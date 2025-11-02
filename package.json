@@ -1,0 +1,22 @@
+{
+  "name": "ai-word-ladder-game",
+  "version": "1.0.0",
+  "description": "A web-based Word Ladder Game with AI opponent using React and Node.js",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": ["word-ladder", "game", "ai", "react", "nodejs", "algorithms"],
+  "author": "AI Assistant",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
+
